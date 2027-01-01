@@ -1,5 +1,14 @@
 # hive-ingestor-web
 
+<!-- hive-badges -->
+
+[![Clojars Project](https://img.shields.io/clojars/v/io.github.hive-agi/hive-ingestor-web.svg)](https://clojars.org/io.github.hive-agi/hive-ingestor-web)
+[![cljdoc](https://cljdoc.org/badge/io.github.hive-agi/hive-ingestor-web)](https://cljdoc.org/d/io.github.hive-agi/hive-ingestor-web/CURRENT)
+[![release](https://github.com/hive-agi/hive-ingestor-web/actions/workflows/release.yml/badge.svg)](https://github.com/hive-agi/hive-ingestor-web/actions/workflows/release.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://opensource.org/licenses/MIT)
+
+<!-- /hive-badges -->
+
 Recursive web ingestion for a hive pipeline: reach an article and the pages it
 links, and land each one as a Document with its structure intact.
 
